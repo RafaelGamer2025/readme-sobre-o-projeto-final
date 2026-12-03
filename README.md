@@ -3,7 +3,39 @@
 O **JOJO-OS** é um projeto de desktop temático inspirado em *JoJo’s Bizarre Adventure*, desenvolvido em Python utilizando o framework **Tkinter**. Ele combina uma área de trabalho visual e imersiva com aplicativos locais, cadastro de usuários, efeitos sonoros, ferramentas de jogos e integrações opcionais.
 
 > **Importante:** O JOJO-OS é um aplicativo de fã executado dentro do Windows ou Linux, **não sendo um sistema operacional real**. Alguns recursos dependem de serviços externos ou de arquivos que devem ser baixados separadamente. A interface e os testes automatizados foram verificados no ambiente de desenvolvimento, o que não substitui testes práticos em computadores Windows e telefones reais.
+---
+# Sobre o JOJO-OS
 
+## Esse é o tipo do meu projeto:
+
+> Aplicativo desktop desenvolvido em Python, com uma interface gráfica inspirada no universo de JoJo’s Bizarre Adventure. O projeto reunirá ferramentas locais, telas interativas, recursos opcionais e easter eggs. Ele será um aplicativo de fã e não um sistema operacional real ou oficial.
+
+## As bibliotecas que vou usar:
+
+- [Python](https://www.python.org/): linguagem principal do projeto.
+- [Tkinter](https://docs.python.org/3/library/tkinter.html): criação da interface gráfica do aplicativo.
+- [Pygame](https://www.pygame.org/docs/): possível integração com jogos, animações e recursos multimídia.
+- [python-dotenv](https://pypi.org/project/python-dotenv/): leitura opcional de configurações armazenadas em variáveis de ambiente.
+
+## Referências úteis:
+
+- [Repositório do projeto no GitHub](https://github.com/RafaelGamer2025/readme-sobre-o-projeto-final): código e documentação do projeto.
+- [Site de apresentação do JOJO-OS](https://jojoos.pythonanywhere.com/): apresentação visual, descrição e recursos planejados.
+- [Documentação oficial do Python](https://docs.python.org/3/): referência da linguagem utilizada no desenvolvimento.
+- [Documentação oficial do Tkinter](https://docs.python.org/3/library/tkinter.html): referência para criação das janelas e componentes da interface.
+- [Documentação oficial do Pygame](https://www.pygame.org/docs/): referência para a possível integração com o jogo.
+
+## Os artigos de orientação que me ajudarão durante o desenvolvimento
+
+- O tutorial oficial apresenta os conceitos básicos da linguagem Python e ajudará na organização do código. [Tutorial do Python](https://docs.python.org/3/tutorial/)
+
+- A documentação do Tkinter explica como criar janelas, botões, menus e outros elementos da interface. [Documentação do Tkinter](https://docs.python.org/3/library/tkinter.html)
+
+- A documentação do Pygame servirá como referência para implementar jogos, animações, áudio e eventos de teclado. [Documentação do Pygame](https://www.pygame.org/docs/)
+
+- O guia do GitHub ajudará a organizar o repositório, os commits e o envio das atualizações do projeto. [Documentação do GitHub](https://docs.github.com/pt)
+
+- A documentação do Markdown ajudará a formatar o README e apresentar o projeto de maneira organizada. [Guia de Markdown do GitHub](https://docs.github.com/pt/get-started/writing-on-github)
 ---
 
 ## 📋 Conteúdo
